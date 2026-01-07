@@ -1,0 +1,1 @@
+console.log("CineScope front-end loaded successfully!");
